@@ -1,0 +1,24 @@
+start time: 2026-03-28 03:39:52.506593
+func name: hello_world
+args: ()
+kwargs: {}
+result: Hello World
+========================================
+start time: 2026-03-28 03:39:52.507761
+func name: summator
+args: (2, 2)
+kwargs: {}
+result: 4
+========================================
+start time: 2026-03-28 03:39:52.508683
+func name: div
+args: (6, 2)
+kwargs: {}
+result: 3.0
+========================================
+start time: 2026-03-28 03:39:52.509467
+func name: summator
+args: (4.3,)
+kwargs: {'b': 2.2}
+result: 6.5
+========================================

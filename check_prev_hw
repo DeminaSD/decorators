@@ -1,0 +1,72 @@
+start time: 2026-03-28 03:37:14.366796
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:37:14.366776
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
+start time: 2026-03-28 03:39:00.693303
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:39:00.693287
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
+start time: 2026-03-28 03:39:01.532181
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:39:01.532162
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
+start time: 2026-03-28 03:39:02.478962
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:39:02.478945
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
+start time: 2026-03-28 03:39:03.053873
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:39:03.053854
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
+start time: 2026-03-28 03:39:52.519109
+func name: parse_nested_list
+args: ([1, 1],)
+kwargs: {}
+result: [1, 1]
+========================================
+start time: 2026-03-28 03:39:52.519092
+func name: parse_nested_list
+args: ([1, [1, 1], 3, 'qqq'],)
+kwargs: {}
+result: [1, 1, 1, 3, 'qqq']
+========================================
